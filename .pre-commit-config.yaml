@@ -1,0 +1,8 @@
+repos:
+  - repo: local
+    hooks:
+      - id: gitleaks
+        name: Detect hardcoded secrets
+        entry: D:/gitleaks_8.30.1_windows_x64/gitleaks.exe git --pre-commit --staged --redact --config .gitleaks.toml
+        language: system
+        pass_filenames: false

@@ -1,0 +1,46 @@
+# Secrets aur environment files
+.env
+.env.*
+!.env.example
+credentials.json
+secrets.json
+*.secret
+*.credentials
+
+# Private keys aur certificates
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+id_rsa
+id_ed25519
+id_ecdsa
+
+# Cloud credentials
+.aws/
+.azure/
+.gcloud/
+
+# Python cache aur virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Generated logs
+*.log
+logs/*.jsonl
+
+# IDE, OS aur temporary files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.bak
+*.swp
